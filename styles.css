@@ -530,13 +530,16 @@ h3 {
 }
 
 .story .section-heading,
-.showcase .section-heading {
+.showcase .section-heading,
+.compare .section-heading,
+.research .section-heading {
   justify-items: center;
   text-align: center;
 }
 
 .story .section-heading h2,
 .showcase .section-heading h2,
+.compare .section-heading h2,
 .research .section-heading h2 {
   max-width: 22ch;
 }
