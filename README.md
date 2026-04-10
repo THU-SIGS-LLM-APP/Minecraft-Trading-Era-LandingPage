@@ -8,13 +8,11 @@
 .
 ├─ assets/
 │  └─ screens/
-├─ .github/
-│  └─ workflows/
-│     └─ deploy-pages.yml
 ├─ doc.pdf
 ├─ index.html
 ├─ script.js
-└─ styles.css
+├─ styles.css
+└─ .nojekyll
 ```
 
 ## 本地运行
@@ -33,11 +31,17 @@ http://localhost:4173
 
 ## GitHub Pages 部署
 
-1. 把整个项目上传到 GitHub 仓库。
-2. 确保默认分支是 `main` 或 `master`。
-3. 进入仓库 `Settings -> Pages`。
-4. 在 `Source` 里选择 `GitHub Actions`。
-5. 推送代码后，仓库内置的 `.github/workflows/deploy-pages.yml` 会自动部署。
+这个项目不需要 GitHub Actions。
+
+因为它是纯静态站，最稳的方式是直接从分支发布：
+
+1. 把项目推送到 GitHub 仓库。
+2. 进入仓库 `Settings -> Pages`。
+3. 在 `Build and deployment` 中选择 `Deploy from a branch`。
+4. 分支选择 `main`，目录选择 `/ (root)`。
+5. 保存后等待 GitHub Pages 发布。
+
+仓库根目录已经包含 `.nojekyll`，会跳过 Jekyll 处理，直接按静态文件发布。
 
 ## 内容来源
 
