@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minecraft: Trading Era | Minecraft + 炒股 Landing Page</title>
+  <meta
+    name="description"
+    content="把 Minecraft 的挖矿、生存、建造和股票交易、量化策略连接到同一个世界里。研究生课程《大模型创新应用》小组作品宣传页。"
+  >
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="返回首页">
+      <span class="brand-mark">M:T</span>
+      <span class="brand-copy">
+        <strong>Minecraft: Trading Era</strong>
+        <!-- <span>研究生课程《大模型创新应用》小组作品</span> -->
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="#loop">玩法闭环</a>
+      <a href="#showcase">界面展示</a>
+      <a href="#difference">差异化</a>
+      <a href="#deploy">部署</a>
+      <a class="nav-cta" href="doc.pdf" target="_blank" rel="noreferrer">查看文档</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Mine. Trade. Quant.</p>
+        <h1>把挖矿、生存和股票交易，塞进同一个 Minecraft 世界。</h1>
+        <p class="hero-lead">
+          这不是把行情面板贴在游戏外面，而是把资源获取、绿宝石奖励、真实美股数据、
+          量化策略和回测结果连成一个真正可玩的经济闭环。
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#showcase">看界面实拍</a>
+          <a class="button button-secondary" href="#deploy">本地 / GitHub 部署</a>
+        </div>
+
+        <ul class="hero-points">
+          <li>基于真实美股数据，并对波动做了更适合游戏体验的放大处理</li>
+          <li>挖矿、打怪、材料交易都能赚取 Emeralds，直接成为入场本金</li>
+          <li>支持交易记录、持仓管理、量化策略、自动执行与策略回测</li>
+        </ul>
+      </div>
+
+      <div class="hero-stage reveal">
+        <article class="media-card media-card-world">
+          <img src="assets/screens/world-view.png" alt="Minecraft 游戏主场景截图">
+          <div class="card-label">Open World</div>
+          <div class="card-caption">
+            <strong>先玩，再学，再交易</strong>
+            <span>玩家先进入熟悉的沙盒世界，再被自然引导进入金融系统。</span>
+          </div>
+        </article>
+
+        <article class="media-card media-card-market">
+          <img src="assets/screens/market-screen.png" alt="游戏内股票交易界面截图">
+          <div class="card-label">Live Market</div>
+          <div class="mini-metric">
+            <span>真实数据映射</span>
+            <strong>Buy / Sell / Chart / Portfolio</strong>
+          </div>
+        </article>
+
+        <article class="media-card media-card-note">
+          <p>零风险金融教育</p>
+          <strong>从采矿本金到自动交易</strong>
+          <span>不是纯建造游戏，也不是纯金融工具，而是一个可玩的市场模拟器。</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="ticker-strip" aria-label="项目关键词">
+      <div class="ticker-track" id="ticker-track"></div>
+    </section>
+
+    <section class="section story" id="loop">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Gameplay Loop</p>
+        <h2>玩家不是在菜单里学金融，而是在行动里学金融。</h2>
+        <p>
+          你们项目最成立的地方，在于“赚钱方式”和“投资方式”不再割裂。玩家每一次挖矿、
+          战斗、建造和交易，都会推着经济系统往前走一步。
+        </p>
+      </div>
+
+      <div class="loop-grid">
+        <article class="loop-card reveal">
+          <span class="step-chip">01</span>
+          <h3>在开放世界里获取资源</h3>
+          <p>随机地形、矿井、动物与怪物提供了熟悉的 Minecraft 生存体验，也提供了第一层经济来源。</p>
+        </article>
+
+        <article class="loop-card reveal">
+          <span class="step-chip">02</span>
+          <h3>把 Emeralds 变成市场本金</h3>
+          <p>玩家通过挖矿、打怪和材料交易获得绿宝石，再把这些虚拟货币投入股票市场。</p>
+        </article>
+
+        <article class="loop-card reveal">
+          <span class="step-chip">03</span>
+          <h3>用真实行情映射做买卖决策</h3>
+          <p>股价基于真实美股数据构建，同时叠加游戏化波动与玩家行为影响，既真实又更有戏剧性。</p>
+        </article>
+
+        <article class="loop-card reveal">
+          <span class="step-chip">04</span>
+          <h3>再进一步，用量化策略接管交易</h3>
+          <p>玩家可以配置均线、止盈止损、定投等策略，让系统自动执行，并通过回测持续优化。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section value-band">
+      <div class="value-copy reveal">
+        <p class="eyebrow">Why It Works</p>
+        <h2>一个“先上手，再理解”的金融入门路径。</h2>
+        <p>
+          官方 Minecraft 缺少真正的金融系统，传统炒股 App 又过于工具化。
+          你们把两端的缺口连了起来，让“金融”第一次可以通过游戏反馈被直觉地感受到。
+        </p>
+
+        <div class="signal-list">
+          <div>
+            <strong>真实市场映射</strong>
+            <span>股票名称做了游戏化包装，但市场逻辑仍然来自现实。</span>
+          </div>
+          <div>
+            <strong>交易数据可视化</strong>
+            <span>持仓、历史、价格曲线、盈亏都能直接在界面里看见。</span>
+          </div>
+          <div>
+            <strong>量化系统可解锁</strong>
+            <span>从手动交易进阶到自动化交易，形成自然的能力成长曲线。</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-panel reveal">
+        <div class="chart-topline">
+          <span>Market Pulse</span>
+          <strong>Villager Trading LLC / AMZN</strong>
+        </div>
+        <svg class="pulse-chart" viewBox="0 0 640 280" role="img" aria-label="股票走势示意图">
+          <defs>
+            <linearGradient id="pulse-fill" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%" stop-color="rgba(72, 255, 137, 0.4)"></stop>
+              <stop offset="100%" stop-color="rgba(72, 255, 137, 0)"></stop>
+            </linearGradient>
+          </defs>
+          <g class="chart-grid">
+            <line x1="40" y1="40" x2="600" y2="40"></line>
+            <line x1="40" y1="100" x2="600" y2="100"></line>
+            <line x1="40" y1="160" x2="600" y2="160"></line>
+            <line x1="40" y1="220" x2="600" y2="220"></line>
+            <line x1="40" y1="40" x2="40" y2="220"></line>
+            <line x1="180" y1="40" x2="180" y2="220"></line>
+            <line x1="320" y1="40" x2="320" y2="220"></line>
+            <line x1="460" y1="40" x2="460" y2="220"></line>
+            <line x1="600" y1="40" x2="600" y2="220"></line>
+          </g>
+          <path id="chart-area" class="chart-area"></path>
+          <path id="chart-line" class="chart-line"></path>
+        </svg>
+
+        <div class="chart-tags">
+          <span>Real U.S. stock data</span>
+          <span>Portfolio tracking</span>
+          <span>Strategy backtesting</span>
+          <span>Emerald economy loop</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section showcase" id="showcase">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Showcase</p>
+        <h2>界面不是概念图，而是你们已有作品的真实截图。</h2>
+        <p>
+          这里展示的都是项目当前已经做出来的页面和交互状态，足够支撑课堂展示、答辩讲解和路演宣传。
+        </p>
+      </div>
+
+      <div class="showcase-grid">
+        <figure class="shot shot-wide reveal">
+          <img src="assets/screens/market-screen.png" alt="股票交易主界面截图">
+          <figcaption>
+            <strong>Market</strong>
+            <span>股票列表、价格曲线、买卖输入框和交易按钮已经形成完整闭环。</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot reveal">
+          <img src="assets/screens/materials-screen.png" alt="材料商城界面截图">
+          <figcaption>
+            <strong>Materials</strong>
+            <span>材料商店让资源流通和经济循环更完整，不只是单向刷钱。</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot reveal">
+          <img src="assets/screens/portfolio-screen.png" alt="持仓页面截图">
+          <figcaption>
+            <strong>Portfolio</strong>
+            <span>持仓数量、均价、现价和盈亏一眼可见，具备基础投资教育价值。</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot reveal">
+          <img src="assets/screens/history-screen.png" alt="交易历史截图">
+          <figcaption>
+            <strong>History</strong>
+            <span>每笔交易时间、动作、价格和总额都有记录，适合复盘与展示。</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot reveal">
+          <img src="assets/screens/pause-menu.png" alt="游戏暂停界面截图">
+          <figcaption>
+            <strong>Seamless Entry</strong>
+            <span>交易市场不是外挂页面，而是直接挂在游戏流程里的入口。</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot shot-wide reveal">
+          <img src="assets/screens/history-detail-screen.png" alt="交易历史详细页面截图">
+          <figcaption>
+            <strong>Full Audit Trail</strong>
+            <span>细化后的记录页能支撑课堂里对盈利、亏损与策略效果的讲解。</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section compare" id="difference">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Differentiation</p>
+        <h2>不是“给 Minecraft 加个股票按钮”，而是重新定义游戏里的经济系统。</h2>
+      </div>
+
+      <div class="compare-grid">
+        <article class="compare-card reveal">
+          <p class="compare-tag">对比原版 Minecraft</p>
+          <h3>从纯沙盒建造，升级为带有金融反馈的开放世界。</h3>
+          <ul>
+            <li>原版强调自由建造，但缺少深度经济系统。</li>
+            <li>你们版本把资源获取、货币积累和市场投资真正打通。</li>
+            <li>“赚了继续加仓，亏了回去挖矿”让循环自然成立。</li>
+          </ul>
+        </article>
+
+        <article class="compare-card reveal">
+          <p class="compare-tag">对比传统炒股 App</p>
+          <h3>从工具逻辑，改成低门槛、可沉浸、零风险的入门体验。</h3>
+          <ul>
+            <li>传统金融工具专业但枯燥，新手容易被数据密度吓退。</li>
+            <li>你们用游戏行为承接金融概念，让止损、均线、仓位更容易被理解。</li>
+            <li>量化策略通过可视化配置而非代码输入，更适合教学演示。</li>
+          </ul>
+        </article>
+
+        <article class="compare-card compare-card-highlight reveal">
+          <p class="compare-tag">核心价值</p>
+          <h3>让本来“不懂股票”的人，愿意先玩进去，再慢慢理解市场。</h3>
+          <p>
+            这正是文档里竞争分析和用户研究共同指向的结论：
+            原版 Minecraft 没有金融深度，传统证券 App 又没有游戏化引导，
+            而你们的作品刚好填上这块空白。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section research">
+      <div class="section-heading reveal">
+        <p class="eyebrow">User Signal</p>
+        <h2>用户反馈证明这个方向是“新鲜且能讲通”的。</h2>
+      </div>
+
+      <div class="research-grid">
+        <blockquote class="quote-card reveal">
+          <p>“这组合很怪，但挺有意思。挖矿赚到的钱再去买股票，这个概念一下就能听懂。”</p>
+          <cite>来自文档中的研究生用户访谈</cite>
+        </blockquote>
+
+        <article class="research-card reveal">
+          <h3>从访谈里能直接读出的产品机会</h3>
+          <ul>
+            <li>量化模块最适合从“止损线、均线、定投模板”这种低门槛入口开始。</li>
+            <li>游戏内应该加入更自然的市场提醒，把“挖矿”和“看盘”再绑紧一点。</li>
+            <li>排行榜和朋友竞争机制会显著增强留存和讨论度。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Minecraft: Trading Era</p>
+  </footer>
+</body>
+</html>
