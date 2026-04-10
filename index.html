@@ -6,7 +6,7 @@
   <title>Minecraft: Trading Era | Minecraft + 炒股 Landing Page</title>
   <meta
     name="description"
-    content="把 Minecraft 的挖矿、生存、建造和股票交易、量化策略连接到同一个世界里。研究生课程《大模型创新应用》小组作品宣传页。"
+    content="把 Minecraft 的挖矿、生存、建造和股票交易、量化策略连接到同一个世界里。"
   >
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
@@ -36,7 +36,8 @@
     <section class="hero section">
       <div class="hero-copy reveal">
         <p class="eyebrow">Mine. Trade. Quant.</p>
-        <h1>把挖矿、生存和股票交易，塞进同一个 Minecraft 世界。</h1>
+        <h1>挖矿、生存和股票交易</h1>
+        <h1>同一个 Minecraft 世界</h1>
         <p class="hero-lead">
           这不是把行情面板贴在游戏外面，而是把资源获取、绿宝石奖励、真实美股数据、
           量化策略和回测结果连成一个真正可玩的经济闭环。
@@ -55,28 +56,56 @@
       </div>
 
       <div class="hero-stage reveal">
-        <article class="media-card media-card-world">
-          <img src="assets/screens/world-view.png" alt="Minecraft 游戏主场景截图">
-          <div class="card-label">Open World</div>
-          <div class="card-caption">
-            <strong>先玩，再学，再交易</strong>
-            <span>玩家先进入熟悉的沙盒世界，再被自然引导进入金融系统。</span>
-          </div>
-        </article>
+        <div class="hero-carousel" data-hero-carousel aria-label="首屏项目截图轮播">
+          <div class="hero-carousel-viewport">
+            <div class="hero-carousel-track">
+              <article class="media-card hero-slide">
+                <img src="assets/screens/world-view.png" alt="Minecraft 游戏主世界截图">
+                <div class="card-label">Open World</div>
+                <div class="card-caption">
+                  <strong>先进入世界，再自然进入市场</strong>
+                  <span>随机地形、资源采集、生存探索先把玩家带入熟悉的沙盒节奏，再逐步引到金融系统。</span>
+                </div>
+              </article>
 
-        <article class="media-card media-card-market">
-          <img src="assets/screens/market-screen.png" alt="游戏内股票交易界面截图">
-          <div class="card-label">Live Market</div>
-          <div class="mini-metric">
-            <span>真实数据映射</span>
-            <strong>Buy / Sell / Chart / Portfolio</strong>
+              <article class="media-card hero-slide">
+                <img src="assets/screens/market-screen.png" alt="Minecraft 游戏内股票交易界面截图">
+                <div class="card-label">Live Market</div>
+                <div class="mini-metric">
+                  <span>真实数据映射 + 游戏化波动</span>
+                  <strong>Buy / Sell / Chart / Portfolio</strong>
+                </div>
+              </article>
+            </div>
           </div>
-        </article>
 
-        <article class="media-card media-card-note">
-          <p>零风险金融教育</p>
-          <strong>从采矿本金到自动交易</strong>
-          <span>不是纯建造游戏，也不是纯金融工具，而是一个可玩的市场模拟器。</span>
+          <div class="hero-carousel-controls">
+            <button class="carousel-button" type="button" data-carousel-prev aria-label="上一张">
+              <span aria-hidden="true">&#8592;</span>
+            </button>
+            <div class="carousel-dots" aria-label="轮播分页">
+              <button class="carousel-dot is-active" type="button" data-carousel-dot="0" aria-label="切换到 Open World"></button>
+              <button class="carousel-dot" type="button" data-carousel-dot="1" aria-label="切换到 Live Market"></button>
+            </div>
+            <button class="carousel-button" type="button" data-carousel-next aria-label="下一张">
+              <span aria-hidden="true">&#8594;</span>
+            </button>
+          </div>
+        </div>
+
+        <article class="hero-note-band">
+          <div>
+            <p>零风险金融教育</p>
+            <strong>从采矿本金到自动交易</strong>
+          </div>
+          <div>
+            <p>不是外挂面板</p>
+            <strong>而是嵌在游戏流程里的经济系统</strong>
+          </div>
+          <div>
+            <p>自动轮播展示</p>
+            <strong>更适合课堂答辩和宣传展示</strong>
+          </div>
         </article>
       </div>
     </section>
@@ -88,10 +117,11 @@
     <section class="section story" id="loop">
       <div class="section-heading reveal">
         <p class="eyebrow">Gameplay Loop</p>
-        <h2>玩家不是在菜单里学金融，而是在行动里学金融。</h2>
+        <h2>在行动里学金融</h2>
         <p>
-          你们项目最成立的地方，在于“赚钱方式”和“投资方式”不再割裂。玩家每一次挖矿、
-          战斗、建造和交易，都会推着经济系统往前走一步。
+          “赚钱”和“投资”不再割裂<br>
+          玩家每一次挖矿、
+          战斗、建造和交易，都会推着经济系统往前走一步
         </p>
       </div>
 
@@ -186,10 +216,10 @@
     <section class="section showcase" id="showcase">
       <div class="section-heading reveal">
         <p class="eyebrow">Showcase</p>
-        <h2>界面不是概念图，而是你们已有作品的真实截图。</h2>
+        <!-- <h2>界面不是概念图，而是你们已有作品的真实截图。</h2>
         <p>
           这里展示的都是项目当前已经做出来的页面和交互状态，足够支撑课堂展示、答辩讲解和路演宣传。
-        </p>
+        </p> -->
       </div>
 
       <div class="showcase-grid">

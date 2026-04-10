@@ -87,6 +87,86 @@ function setupReveal() {
   elements.forEach((element) => observer.observe(element));
 }
 
+function setupHeroCarousel() {
+  const carousel = document.querySelector("[data-hero-carousel]");
+  if (!carousel) {
+    return;
+  }
+
+  const track = carousel.querySelector(".hero-carousel-track");
+  const slides = Array.from(carousel.querySelectorAll(".hero-slide"));
+  const prevButton = carousel.querySelector("[data-carousel-prev]");
+  const nextButton = carousel.querySelector("[data-carousel-next]");
+  const dots = Array.from(carousel.querySelectorAll("[data-carousel-dot]"));
+
+  if (!track || slides.length <= 1) {
+    return;
+  }
+
+  let currentIndex = 0;
+  let autoTimer = null;
+
+  function render() {
+    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+    dots.forEach((dot, index) => {
+      const active = index === currentIndex;
+      dot.classList.toggle("is-active", active);
+      dot.setAttribute("aria-pressed", String(active));
+    });
+  }
+
+  function stopAuto() {
+    if (autoTimer) {
+      clearInterval(autoTimer);
+      autoTimer = null;
+    }
+  }
+
+  function startAuto() {
+    stopAuto();
+    autoTimer = setInterval(() => {
+      goTo(currentIndex + 1, false);
+    }, 5000);
+  }
+
+  function goTo(index, resetTimer = true) {
+    currentIndex = (index + slides.length) % slides.length;
+    render();
+
+    if (resetTimer) {
+      startAuto();
+    }
+  }
+
+  prevButton?.addEventListener("click", () => goTo(currentIndex - 1));
+  nextButton?.addEventListener("click", () => goTo(currentIndex + 1));
+
+  dots.forEach((dot) => {
+    dot.addEventListener("click", () => {
+      const index = Number(dot.getAttribute("data-carousel-dot"));
+      goTo(index);
+    });
+  });
+
+  carousel.addEventListener("mouseenter", stopAuto);
+  carousel.addEventListener("mouseleave", startAuto);
+  carousel.addEventListener("focusin", stopAuto);
+  carousel.addEventListener("focusout", startAuto);
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      stopAuto();
+      return;
+    }
+
+    startAuto();
+  });
+
+  render();
+  startAuto();
+}
+
 buildTicker();
 drawChart();
 setupReveal();
+setupHeroCarousel();
